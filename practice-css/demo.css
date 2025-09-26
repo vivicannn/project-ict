@@ -1,0 +1,50 @@
+.external {
+    color: yellow;
+    background-color: blue;
+}
+
+/* Tag Selector Example */
+body {
+    background-color: #f4f5ff;
+}
+
+h2 {
+    background-color: maroon;
+    color: white;
+    padding: 2rem;
+}
+
+/* Class Selector Example*/
+.title {
+    background-color: yellow;
+    color: blue;
+}
+
+.p-6 {
+    padding: 6rem;
+}
+
+/* Id Selector Example */
+#main {
+    padding: 8rem;
+    background-color: aquamarine;
+}
+
+#profile {
+    padding: 5rem;
+    background-color: brown;
+    color: white;
+}
+
+/* Grouping Selector*/
+/* Menyederhanakan Selector yang mempunyai deklarasi sama*/
+h3, h4 {
+    border: 1px white dashed; 
+}
+
+/* Universal Selector*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
